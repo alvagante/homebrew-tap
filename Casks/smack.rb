@@ -1,6 +1,6 @@
 cask "smack" do
-  version "1.0.0"
-  sha256 "abf48f9082b95d1c734e216a1e6d19d8308ad0f99f74d197339f19f89f0ebbad"
+  version "1.1.0"
+  sha256 "74f757ae16f0582c324daf1f24a813c38e11a623843b87cd9f522fc1485d2ff8"
 
   url "https://github.com/alvagante/smack/releases/download/v#{version}/Smack-v#{version}-macOS-arm64.zip"
   name "Smack"
